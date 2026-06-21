@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="808" height="1945" viewBox="0 0 808 1945" font-family="Poppins, sans-serif">
+  <defs>
+    
+    <linearGradient id="apiGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dad6ce"></stop>
+      <stop offset="24%" stop-color="#d0ccc4"></stop>
+      <stop offset="46%" stop-color="#9a9aa0"></stop>
+      <stop offset="64%" stop-color="#3a4250"></stop>
+      <stop offset="82%" stop-color="#1b2330"></stop>
+      <stop offset="100%" stop-color="#151c28"></stop>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="808" height="1945" fill="#ffffff"></rect>
+  <rect x="0" y="0" width="808" height="1485" fill="url(#apiGrad)"></rect>
+
+  
+  <text x="86" y="650" font-size="124" font-weight="700" letter-spacing="-3" fill="#ffffff">APIs</text>
+  <text x="90" y="704" font-size="37" font-weight="600" letter-spacing="6" fill="#c9c9cf">REST <tspan fill="#e35a2c">•</tspan> GRAPHQL</text>
+
+  
+  <rect x="88" y="748" width="96" height="5" rx="2" fill="#e35a2c"></rect>
+
+  
+  <text x="88" y="838" font-size="54" font-weight="700" fill="#ffffff">BUILD FLEXIBLE</text>
+  <text x="88" y="895" font-size="54" font-weight="700" fill="#ffffff">AND SCALABLE</text>
+  <text x="88" y="952" font-size="54" font-weight="700" fill="#ffffff">SERVICES</text>
+
+  
+  <svg x="88" y="1059" width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="#e35a2c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="24" cy="24" r="18"></circle>
+    <ellipse cx="24" cy="24" rx="8" ry="18"></ellipse>
+    <line x1="6" y1="24" x2="42" y2="24"></line>
+    <line x1="9.5" y1="14" x2="38.5" y2="14"></line>
+    <line x1="9.5" y1="34" x2="38.5" y2="34"></line>
+    <circle cx="6" cy="24" r="2" fill="#e35a2c" stroke="none"></circle>
+    <circle cx="38.5" cy="14" r="2" fill="#e35a2c" stroke="none"></circle>
+    <circle cx="24" cy="42" r="2" fill="#e35a2c" stroke="none"></circle>
+  </svg>
+  <text x="184" y="1080" font-size="23" font-weight="600" letter-spacing="1.1" fill="#ffffff">DESIGN POWERFUL</text>
+  <text x="184" y="1109" font-size="23" font-weight="600" letter-spacing="1.1" fill="#ffffff">API ARCHITECTURES</text>
+
+  <line x1="88" y1="1147" x2="720" y2="1147" stroke="#ffffff" stroke-opacity="0.13" stroke-width="1"></line>
+
+  
+  <svg x="88" y="1180" width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="#e35a2c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 14 h7 a3.2 3.2 0 1 1 6.4 0 H30 v6.6 a3.2 3.2 0 1 0 0 6.4 V34 h-6.6 a3.2 3.2 0 1 1 -6.4 0 H10 v-6.6 a3.2 3.2 0 1 0 0 -6.4 Z"></path>
+  </svg>
+  <text x="184" y="1201" font-size="23" font-weight="600" letter-spacing="1.1" fill="#ffffff">SEAMLESS INTEGRATION</text>
+  <text x="184" y="1230" font-size="23" font-weight="600" letter-spacing="1.1" fill="#ffffff">AND CONNECTIVITY</text>
+
+  <line x1="88" y1="1268" x2="720" y2="1268" stroke="#ffffff" stroke-opacity="0.13" stroke-width="1"></line>
+
+  
+  <svg x="88" y="1301" width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="#e35a2c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 5 L40 11 V24 C40 34 33 40 24 43 C15 40 8 34 8 24 V11 Z"></path>
+    <polyline points="17,24 22,29 32,18"></polyline>
+  </svg>
+  <text x="184" y="1322" font-size="23" font-weight="600" letter-spacing="1.1" fill="#ffffff">SECURE, RELIABLE</text>
+  <text x="184" y="1351" font-size="23" font-weight="600" letter-spacing="1.1" fill="#ffffff">AND PERFORMANT</text>
+
+  
+  <rect x="80" y="1549" width="648" height="188" rx="14" fill="#161d29"></rect>
+
+  
+  <svg x="180" y="1617" width="60" height="58" viewBox="0 0 56 56" fill="none" stroke="#8b94a3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="6" y="6" width="44" height="12" rx="2.5"></rect>
+    <rect x="6" y="22" width="44" height="12" rx="2.5"></rect>
+    <rect x="6" y="38" width="44" height="12" rx="2.5"></rect>
+    <circle cx="43" cy="12" r="1.5" fill="#8b94a3" stroke="none"></circle>
+    <circle cx="43" cy="28" r="1.5" fill="#8b94a3" stroke="none"></circle>
+    <circle cx="43" cy="44" r="1.5" fill="#8b94a3" stroke="none"></circle>
+  </svg>
+
+  <svg x="266" y="1639" width="72" height="8" viewBox="0 0 72 8"><line x1="3" y1="4" x2="69" y2="4" stroke="#5b6577" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="0 14"></line></svg>
+
+  
+  <text x="404" y="1665" font-size="74" font-weight="500" fill="#e35a2c" text-anchor="middle" font-family="&#39;Roboto Mono&#39;, monospace">{ }</text>
+
+  <svg x="470" y="1639" width="72" height="8" viewBox="0 0 72 8"><line x1="3" y1="4" x2="69" y2="4" stroke="#5b6577" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="0 14"></line></svg>
+
+  
+  <svg x="560" y="1615" width="60" height="62" viewBox="0 0 56 58" fill="none" stroke="#8b94a3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="28" cy="13" rx="19" ry="7"></ellipse>
+    <path d="M9 13 V45 c0 4 8.5 7 19 7 s19 -3 19 -7 V13"></path>
+    <path d="M9 29 c0 4 8.5 7 19 7 s19 -3 19 -7"></path>
+  </svg>
+
+  
+  <rect x="80" y="1791" width="544" height="11" rx="6" fill="#e7e3da"></rect>
+  <rect x="80" y="1818" width="363" height="11" rx="6" fill="#e7e3da"></rect>
+  <rect x="80" y="1845" width="194" height="11" rx="6" fill="#e7e3da"></rect>
+</svg>

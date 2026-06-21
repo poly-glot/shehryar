@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="100" viewBox="0 0 200 100">
+  <defs></defs>
+  <path d="M18 72 C26 50 44 38 66 42 C61 36 60 30 63 25 C68 31 73 34 79 33 C74 39 73 47 70 52 C58 46 43 50 37 61 C33 67 30 73 28 78 C24 76 20 74 18 72 Z" fill="#2c2722"></path>
+  <path d="M52 60 C56 66 60 68 66 67 C61 71 55 71 50 67 Z" fill="#2c2722"></path>
+  <circle cx="68" cy="40" r="2" fill="#de6f1f"></circle>
+  <text x="92" y="48" font-size="22" font-weight="700" fill="#2c2722">My<tspan fill="#de6f1f">SQL</tspan></text>
+  <text x="92" y="70" font-size="11" font-weight="600" fill="#6f665d" letter-spacing="1.5">DATABASE</text>
+</svg>

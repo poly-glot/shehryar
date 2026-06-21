@@ -1,75 +1,219 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8"/>
-        <title>My name is Shehryar | Hello!</title>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-        <meta name="viewport" content="width=device-width, maximum-scale=1, initial-scale=1"/>
+    <title>Shehryar — Full Stack Developer</title>
+    <meta name="description" content="Shehryar — full stack developer building polished products end to end across frontend, backend and mobile.">
+    <meta name="theme-color" content="#1b1a1a">
 
-        <!--Google Font-->
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;900&display=swap" rel="stylesheet">
 
-        <link rel="stylesheet"  href="reset.css" >
-        <link rel="stylesheet"  href="style.css" >
-    </head>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
 
-    <body class="body">
+    <script src="site.js" defer></script>
+</head>
 
-        <main>
-            <header class="greetings">
-                <div class="greetings__heading">
-                    Hello There<span class="brandedText">!</span>
-                </div>
-            </header>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-            <div class="intro">
-                <div class="intro__subtitle">
-                    I am
-                </div>
-                <div class="intro__title">
-                    Shehryar<span class="brandedText">.</span>
-                </div>
-                <div class="intro__feature">
-                    <p>Full Stack Developer</p>
+    <nav class="nav" aria-label="Primary">
+        <a class="nav__brand" href="#top">Shehryar</a>
+        <div class="nav__links">
+            <a class="nav__link" href="#work">Work</a>
+            <a class="nav__link" href="#about">About</a>
+            <a class="nav__link" href="#contact">Contact</a>
+            <button class="nav__motion" type="button" aria-pressed="false" aria-label="Pause background motion">
+                <svg class="nav__motion-ico" viewBox="0 0 12 12" width="13" height="13" fill="currentColor" aria-hidden="true">
+                    <g class="nav__motion-bars"><rect x="2" y="1.5" width="3" height="9" rx="1"></rect><rect x="7" y="1.5" width="3" height="9" rx="1"></rect></g>
+                    <path class="nav__motion-play" d="M3 1.5 L10.5 6 L3 10.5 Z"></path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main" tabindex="-1">
+
+        <section id="top" class="screen home">
+            <div class="home__collage" data-depth="1.1" aria-hidden="true">
+                <div class="home__frame home__frame--1" data-speed="-0.34" data-base="rotate(-7deg)" data-float="1.05" data-phase="0"></div>
+                <div class="home__frame home__frame--2" data-speed="-0.15" data-base="rotate(8deg)" data-float="0.85" data-phase="1.3"></div>
+                <div class="home__frame home__frame--3" data-speed="-0.44" data-base="rotate(5deg)" data-float="1.15" data-phase="2.6"></div>
+                <div class="home__frame home__frame--4" data-speed="-0.22" data-base="rotate(-6deg)" data-float="0.9" data-phase="3.9"></div>
+                <div class="home__frame home__frame--5" data-speed="-0.08" data-base="rotate(2deg)" data-float="1.0" data-phase="5.2"></div>
+            </div>
+            <div class="home__veil" aria-hidden="true"></div>
+
+            <div class="home__copy" data-speed="0.05" data-depth="1">
+                <p class="eyebrow" data-reveal>Hello There!</p>
+                <h1 class="home__title" data-reveal>I am Shehryar<span class="accent">.</span></h1>
+                <p class="home__lead" data-reveal>Full Stack Developer<br>frontend, backend &amp; mobile development.</p>
+            </div>
+
+            <div class="scroll-cue" aria-hidden="true">
+                <span class="scroll-cue__label">Scroll</span>
+                <svg class="scroll-cue__mouse" width="24" height="38" viewBox="0 0 24 38" fill="none">
+                    <rect x="1.5" y="1.5" width="21" height="35" rx="10.5" stroke="currentColor" stroke-width="1.6"></rect>
+                    <circle class="scroll-cue__dot" cx="12" cy="9" r="2.4" fill="currentColor"></circle>
+                </svg>
+            </div>
+        </section>
+
+        <section class="screen showcase" data-nav-ink="dark" aria-labelledby="showcase-title">
+            <div class="showcase__intro" data-speed="0.04" data-depth="0.85">
+                <h2 class="section-title" id="showcase-title" data-reveal>Here's what I do.</h2>
+                <p class="section-lead" data-reveal>
+                    I build right across the stack<br>
+                    fast, fluid web interfaces, cross-platform apps that feel native on iOS and Android, and the flexible,
+                    scalable APIs that power them.
+                    One developer, end to end.
+                </p>
+            </div>
+
+            <div class="deck" data-depth="0.55" data-base="translateX(-50%)">
+                <article class="deck__card deck__card--2" data-speed="0.30" data-base="translateY(16px) scale(0.95)"><img class="deck__img" src="images/tools_frontend.svg" width="808" height="1947" alt="Frontend with React — building fast, fluid, component-driven interfaces that hot-reload instantly and stay responsive on every screen." loading="lazy" decoding="async"></article>
+                <article class="deck__card deck__card--3" data-speed="0.46" data-base="translateY(-18px) scale(1.05)"><img class="deck__img" src="images/tools_mobile.svg" width="808" height="1947" alt="Mobile with React Native — cross-platform apps that feel native on iOS and Android, shown as a phone running an analytics dashboard." loading="lazy" decoding="async"></article>
+                <article class="deck__card deck__card--4" data-speed="0.30" data-base="translateY(16px) scale(0.95)"><img class="deck__img" src="images/tools_api.svg" width="808" height="1945" alt="APIs in REST and GraphQL — flexible, scalable services connecting endpoints, JSON and databases with secure, reliable performance." loading="lazy" decoding="async"></article>
+            </div>
+        </section>
+
+        <section class="screen collections" aria-labelledby="collections-title">
+            <div class="collections__intro" data-speed="0.04" data-depth="0.85">
+                <h2 class="section-title" id="collections-title" data-reveal>Tools I build with.</h2>
+                <p class="section-lead" data-reveal>A stack honed across web and mobile <br> chosen for speed, reliability and great UX.</p>
+                <div class="pills" data-reveal>
+                    <span class="pill">Frontend</span><span class="pill__sep">|</span>
+                    <span class="pill pill--muted">Backend</span><span class="pill__sep">|</span>
+                    <span class="pill pill--muted">Mobile</span><span class="pill__sep">|</span>
+                    <span class="pill pill--muted">APIs</span><span class="pill__sep">|</span>
+                    <span class="pill pill--muted">Cloud</span>
                 </div>
             </div>
 
-            <div class="banner">
-                <h2 class="banner__text">What I Do?</h2>
+            <div class="collections__stage">
+                <div class="collections__field" data-depth="0.45">
+                    <div class="grid" aria-hidden="true">
+                        <article class="grid__card grid__card--c1 grid__card--r1" data-enter="1"><div class="slot grid__media"><img class="grid__logo" src="images/tool_logos/1-react.svg" alt="" loading="lazy" decoding="async"></div><div class="grid__meta"><span class="grid__avatar"></span><span class="grid__lines"><span class="mock__bar"></span><span class="mock__bar"></span></span><span class="grid__heart">&#9829;</span></div></article>
+                        <article class="grid__card grid__card--c2 grid__card--r1" data-enter="1"><div class="slot grid__media"><img class="grid__logo" src="images/tool_logos/2-react-native.svg" alt="" loading="lazy" decoding="async"></div><div class="grid__meta"><span class="grid__avatar"></span><span class="grid__lines"><span class="mock__bar"></span><span class="mock__bar"></span></span><span class="grid__heart">&#9829;</span></div></article>
+                        <article class="grid__card grid__card--c4 grid__card--r1" data-enter="1"><div class="slot grid__media"><img class="grid__logo" src="images/tool_logos/3-nextjs.svg" alt="" loading="lazy" decoding="async"></div><div class="grid__meta"><span class="grid__avatar"></span><span class="grid__lines"><span class="mock__bar"></span><span class="mock__bar"></span></span><span class="grid__heart">&#9829;</span></div></article>
+                        <article class="grid__card grid__card--c5 grid__card--r1" data-enter="1"><div class="slot grid__media"><img class="grid__logo" src="images/tool_logos/4-ai.svg" alt="" loading="lazy" decoding="async"></div><div class="grid__meta"><span class="grid__avatar"></span><span class="grid__lines"><span class="mock__bar"></span><span class="mock__bar"></span></span><span class="grid__heart">&#9829;</span></div></article>
+                        <article class="grid__card grid__card--c1 grid__card--r2" data-enter="1"><div class="slot grid__media"><img class="grid__logo" src="images/tool_logos/5-php.svg" alt="" loading="lazy" decoding="async"></div><div class="grid__meta"><span class="grid__avatar"></span><span class="grid__lines"><span class="mock__bar"></span><span class="mock__bar"></span></span><span class="grid__heart">&#9829;</span></div></article>
+                        <article class="grid__card grid__card--c2 grid__card--r2" data-enter="1"><div class="slot grid__media"><img class="grid__logo" src="images/tool_logos/6-drupal.svg" alt="" loading="lazy" decoding="async"></div><div class="grid__meta"><span class="grid__avatar"></span><span class="grid__lines"><span class="mock__bar"></span><span class="mock__bar"></span></span><span class="grid__heart">&#9829;</span></div></article>
+                        <article class="grid__card grid__card--c4 grid__card--r2" data-enter="1"><div class="slot grid__media"><img class="grid__logo" src="images/tool_logos/7-java.svg" alt="" loading="lazy" decoding="async"></div><div class="grid__meta"><span class="grid__avatar"></span><span class="grid__lines"><span class="mock__bar"></span><span class="mock__bar"></span></span><span class="grid__heart">&#9829;</span></div></article>
+                        <article class="grid__card grid__card--c5 grid__card--r2" data-enter="1"><div class="slot grid__media"><img class="grid__logo" src="images/tool_logos/8-mysql.svg" alt="" loading="lazy" decoding="async"></div><div class="grid__meta"><span class="grid__avatar"></span><span class="grid__lines"><span class="mock__bar"></span><span class="mock__bar"></span></span><span class="grid__heart">&#9829;</span></div></article>
+                    </div>
+
+                    <div class="featured" data-speed="0.4" data-base="translate(-50%,-50%) scale(1.02)">
+                        <video class="slot featured__media" src="images/videos/fullstack2_promo.mp4" poster="images/videos/fullstack2_promo-poster.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+                        <div class="featured__body">
+                            <span class="featured__badge"><span class="featured__sym">&lt;/&gt;</span></span>
+                            <p class="featured__name">Full Stack</p>
+                            <p class="featured__desc">Frontend to backend to deployment <br> I build and ship complete products.</p>
+                            <p class="featured__status">Available for <strong>freelance</strong></p>
+                            <a class="featured__cta" href="#contact">Get in touch</a>
+                        </div>
+                    </div>
+                </div>
             </div>
+        </section>
 
-            <section class="feature">
-                <div class="feature__icon">
-                    <img src="images/frontend.png" width="128" height="128" alt="Frontend Icon">
-                </div>
-                <h1 class="feature__title">FRONTEND</h1>
-                <div class="feature__text">
-                    <p>I develop appealing frontend for websites and mobile applications</p>
-                </div>
-            </section>
+        <section class="screen statement" data-nav-ink="dark" aria-labelledby="statement-title">
+            <span class="statement__mark" data-speed="-0.3" aria-hidden="true">,,</span>
+            <div class="statement__body" data-speed="0.05" data-depth="1">
+                <p class="eyebrow eyebrow--ink" data-reveal>(01 — Approach)</p>
+                <h2 class="statement__title" id="statement-title" data-reveal>I turn <span class="gradient-text">ambitious ideas</span> into<br>fast, reliable software<br>from first commit to production.</h2>
+            </div>
+        </section>
 
-            <section class="feature feature--alternative">
-                <div class="feature__icon">
-                    <img src="images/backend.png" width="128" height="128" alt="Backend Icon">
+        <section id="work" class="screen project project--dark" aria-labelledby="work-1-title">
+            <div class="project__intro project__intro--top" data-speed="0.06" data-depth="0.5">
+                <p class="eyebrow" data-reveal>Web — 2026</p>
+                <h2 class="project__title" id="work-1-title" data-reveal>itg</h2>
+            </div>
+            <figure class="browser" data-speed="0.46" data-depth="0.85">
+                <div class="browser__bar" aria-hidden="true">
+                    <span class="browser__dot browser__dot--red"></span>
+                    <span class="browser__dot browser__dot--amber"></span>
+                    <span class="browser__dot browser__dot--green"></span>
+                    <span class="browser__url">inspiredthinking.group</span>
                 </div>
-                <h1 class="feature__title">BACKEND</h1>
-                <div class="feature__text">
-                    <p>I develop efficient backend for websites and mobile applications</p>
-                </div>
-            </section>
+                <video class="browser__shot" src="images/videos/itg.mp4" poster="images/videos/itg-poster.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+            </figure>
+            <div class="project__intro project__intro--bottom" data-speed="0.06" data-depth="0.5">
+                <p class="project__note" data-reveal>
+                    A high-performance <strong>Enterprise Composable Platform</strong> engineered for a multi-pillar corporate group.
+                    This project decouples a <strong>Drupal Multisite</strong> backend into a blazing-fast <strong>Next.js SSR</strong>
+                    frontend, delivering a web experience that is ultra-accessible, lightning-fast, and a total joy to use.
+                </p>
+            </div>
+        </section>
 
-            <section class="feature">
-                <div class="feature__icon">
-                    <img src="images/api.png" width="128" height="128" alt="API Icon">
+        <section class="screen project project--navy" aria-labelledby="work-2-title">
+            <div class="project__intro project__intro--top" data-speed="0.06" data-depth="0.5">
+                <p class="eyebrow" data-reveal>Web — 2025</p>
+                <h2 class="project__title" id="work-2-title" data-reveal>amarin</h2>
+            </div>
+            <figure class="browser" data-speed="0.46" data-depth="0.85">
+                <div class="browser__bar" aria-hidden="true">
+                    <span class="browser__dot browser__dot--red"></span>
+                    <span class="browser__dot browser__dot--amber"></span>
+                    <span class="browser__dot browser__dot--green"></span>
+                    <span class="browser__url">amarincorp.com</span>
                 </div>
-                <h1 class="feature__title">API</h1>
-                <div class="feature__text">
-                    <p>I develop API and integrate them into applications and servers</p>
-                </div>
-            </section>
-        </main>
+                <video class="browser__shot" src="images/videos/amarin.mp4" poster="images/videos/amarin-poster.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+            </figure>
+            <div class="project__intro project__intro--bottom" data-speed="0.06" data-depth="0.5">
+                <p class="project__note" data-reveal>
+                    A unified corporate web platform for a <strong>global pharmaceutical</strong> company that transforms fragmented
+                    corporate content into a seamless digital experience. By decoupling a robust <strong>Drupal Multisite</strong>
+                    governance engine into a component-driven <strong>Next.js SSR</strong> frontend, the platform delivers science,
+                    investor, and newsroom media through a unified, WCAG-accessible interface that remains effortless
+                    for every audience.
+                </p>
+            </div>
+        </section>
 
-    </body>
+        <section id="about" class="screen about" data-nav-ink="dark" aria-labelledby="about-title">
+            <div class="about__portrait" data-speed="0.22" data-depth="0.9">
+                <div class="slot about__photo" aria-hidden="true"></div>
+            </div>
+            <div class="about__body" data-speed="0.04" data-depth="0.9">
+                <p class="eyebrow eyebrow--muted" data-reveal>(02 — About)</p>
+                <h2 class="about__title" id="about-title" data-reveal>
+                    A full-stack developer passionate<br>
+                    about delivering <span class="gradient-text">polished products</span><br>
+                    from start to finish, including<br>
+                    frontend, backend, and mobile platforms.
+                </h2>
+                <ul class="tags" data-reveal>
+                    <li>React</li>
+                    <li>Node.js</li>
+                    <li>React Native</li>
+                    <li>TypeScript</li>
+                    <li>Cloud</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contact" class="screen contact" aria-labelledby="contact-title">
+            <div class="contact__glow" aria-hidden="true"></div>
+            <div class="contact__body" data-speed="0.04" data-depth="0.9">
+                <p class="eyebrow eyebrow--muted" data-reveal>(03 — Contact)</p>
+                <h2 class="contact__title" id="contact-title" data-reveal>Let's work<br>together</h2>
+                <a class="contact__email" href="mailto:hello@shehryar.dev">hello@shehryar.dev</a>
+            </div>
+            <footer class="footer">
+                <div class="footer__social">
+                    <a href="https://github.com/Shehryar1004">GitHub</a>
+                </div>
+                <p class="footer__copy">© 2026 Shehryar</p>
+            </footer>
+        </section>
+
+    </main>
+</body>
 </html>

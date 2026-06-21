@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="100" viewBox="0 0 200 100">
+  <defs></defs>
+  <circle cx="46" cy="50" r="30" fill="#2c2722"></circle>
+  <path d="M35 36 V64 M35 36 L60 66 M60 38 V58" stroke="#efeae0" stroke-width="3.4" fill="none" stroke-linecap="round"></path>
+  <circle cx="60" cy="48" r="2.6" fill="#de6f1f"></circle>
+  <text x="86" y="59" font-size="26" font-weight="700" fill="#2c2722">Next<tspan font-weight="600">.js</tspan></text>
+</svg>

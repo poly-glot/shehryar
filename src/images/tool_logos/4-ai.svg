@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="100" viewBox="0 0 200 100">
+  <defs></defs>
+  <path d="M50 24 C53.5 43 57 46.5 76 50 C57 53.5 53.5 57 50 76 C46.5 57 43 53.5 24 50 C43 46.5 46.5 43 50 24 Z" fill="#de6f1f"></path>
+  <path d="M74 26 C75.5 33 77 34.5 84 36 C77 37.5 75.5 39 74 46 C72.5 39 71 37.5 64 36 C71 34.5 72.5 33 74 26 Z" fill="#2c2722"></path>
+  <text x="98" y="62" font-size="34" font-weight="700" fill="#2c2722">AI</text>
+</svg>

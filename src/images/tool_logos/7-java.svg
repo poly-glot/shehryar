@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="100" viewBox="0 0 200 100">
+  <defs></defs>
+  <g fill="none" stroke="#de6f1f" stroke-width="3" stroke-linecap="round">
+    <path d="M42 18 c5 5 -5 9 0 16"></path>
+    <path d="M52 14 c5 5 -5 9 0 16"></path>
+  </g>
+  <path d="M30 46 h32 v12 a10 10 0 0 1 -10 10 H40 a10 10 0 0 1 -10 -10 z" fill="#2c2722"></path>
+  <path d="M62 48 a8 8 0 0 1 0 14" fill="none" stroke="#2c2722" stroke-width="3.5"></path>
+  <rect x="28" y="74" width="38" height="4" rx="2" fill="#de6f1f"></rect>
+  <text x="84" y="59" font-size="27" font-weight="700" fill="#2c2722">Java</text>
+</svg>

@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="808" height="1947" viewBox="0 0 808 1947" font-family="Poppins, sans-serif">
+  <defs>
+    
+    <clipPath id="screenClip"><rect x="420" y="446" width="320" height="708" rx="44"></rect></clipPath>
+  </defs>
+
+  
+  <rect x="0" y="0" width="808" height="1947" fill="#f1eee7"></rect>
+  <rect x="0" y="1238" width="808" height="709" fill="#e3741b"></rect>
+
+  
+  <circle cx="575" cy="858" r="232" fill="#e3741b"></circle>
+
+  
+  <text x="68" y="205" font-size="112" font-weight="800" letter-spacing="-3" fill="#191919">Mobile</text>
+  <text x="70" y="300" font-size="70" font-weight="700" letter-spacing="-1" fill="#e3741b">react native</text>
+  <rect x="72" y="344" width="118" height="6" rx="3" fill="#e3741b"></rect>
+
+  <text class="body" x="72" y="446" font-size="29" font-weight="400" fill="#2b2b2b">Build once,</text>
+  <text class="body" x="72" y="484" font-size="29" font-weight="400" fill="#2b2b2b">run anywhere.</text>
+  <text class="body" x="72" y="522" font-size="29" font-weight="400" fill="#2b2b2b">Create native</text>
+  <text class="body" x="72" y="560" font-size="29" font-weight="400" fill="#2b2b2b">experiences</text>
+  <text class="body" x="72" y="598" font-size="29" font-weight="400" fill="#2b2b2b">that scale.</text>
+
+  
+  <svg x="72" y="648" width="46" height="46" viewBox="0 0 24 24" fill="#191919">
+    <path d="M17.05 12.04c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.02-3.76-2.05-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.89 2.65 3.24 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.39.81 1.4-.03 2.29-1.27 3.14-2.53.99-1.45 1.4-2.85 1.42-2.92-.03-.01-2.73-1.05-2.76-4.16zM14.69 4.5c.72-.87 1.2-2.08 1.07-3.28-1.03.04-2.28.69-3.02 1.56-.66.77-1.24 2-1.08 3.18 1.15.09 2.32-.59 3.03-1.46z"></path>
+  </svg>
+  <svg x="148" y="650" width="46" height="46" viewBox="0 0 24 24" fill="#191919">
+    <path d="M5.5 10.5a1.1 1.1 0 0 0-1.1 1.1v4.6a1.1 1.1 0 0 0 2.2 0v-4.6a1.1 1.1 0 0 0-1.1-1.1zm13 0a1.1 1.1 0 0 0-1.1 1.1v4.6a1.1 1.1 0 0 0 2.2 0v-4.6a1.1 1.1 0 0 0-1.1-1.1zM7 10.6v6.3a1 1 0 0 0 1 1h.8v2.4a1.1 1.1 0 0 0 2.2 0v-2.4h2v2.4a1.1 1.1 0 0 0 2.2 0v-2.4h.8a1 1 0 0 0 1-1v-6.3z"></path>
+    <path d="M15.2 5.4l.9-1.6a.3.3 0 0 0-.5-.3l-.95 1.7A6 6 0 0 0 12 4.6a6 6 0 0 0-2.65.6L8.4 3.5a.3.3 0 0 0-.5.3l.9 1.6A5 5 0 0 0 7 9.6h10a5 5 0 0 0-1.8-4.2zM9.7 7.6a.7.7 0 1 1 0-1.4.7.7 0 0 1 0 1.4zm4.6 0a.7.7 0 1 1 0-1.4.7.7 0 0 1 0 1.4z"></path>
+  </svg>
+  <svg x="226" y="650" width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#191919" stroke-width="1.5">
+    <circle cx="12" cy="12" r="9"></circle>
+    <ellipse cx="12" cy="12" rx="4" ry="9"></ellipse>
+    <line x1="3" y1="12" x2="21" y2="12"></line>
+    <line x1="4.8" y1="7" x2="19.2" y2="7"></line>
+    <line x1="4.8" y1="17" x2="19.2" y2="17"></line>
+  </svg>
+
+  
+  <rect x="72" y="838" width="156" height="156" rx="32" fill="#ffffff"></rect>
+  <svg x="92" y="858" width="116" height="116" viewBox="0 0 92 92" fill="none" stroke="#e3741b" stroke-width="3.4">
+    <circle cx="46" cy="46" r="6" fill="#e3741b" stroke="none"></circle>
+    <ellipse cx="46" cy="46" rx="36" ry="13.5"></ellipse>
+    <ellipse cx="46" cy="46" rx="36" ry="13.5" transform="rotate(60 46 46)"></ellipse>
+    <ellipse cx="46" cy="46" rx="36" ry="13.5" transform="rotate(120 46 46)"></ellipse>
+  </svg>
+
+  
+  <g fill="#d8d2c8">
+    
+    <g><circle cx="80" cy="1052" r="3"></circle><circle cx="104" cy="1052" r="3"></circle><circle cx="128" cy="1052" r="3"></circle><circle cx="152" cy="1052" r="3"></circle><circle cx="176" cy="1052" r="3"></circle><circle cx="200" cy="1052" r="3"></circle><circle cx="224" cy="1052" r="3"></circle><circle cx="248" cy="1052" r="3"></circle></g>
+    <g><circle cx="80" cy="1076" r="3"></circle><circle cx="104" cy="1076" r="3"></circle><circle cx="128" cy="1076" r="3"></circle><circle cx="152" cy="1076" r="3"></circle><circle cx="176" cy="1076" r="3"></circle><circle cx="200" cy="1076" r="3"></circle><circle cx="224" cy="1076" r="3"></circle><circle cx="248" cy="1076" r="3"></circle></g>
+    <g><circle cx="80" cy="1100" r="3"></circle><circle cx="104" cy="1100" r="3"></circle><circle cx="128" cy="1100" r="3"></circle><circle cx="152" cy="1100" r="3"></circle><circle cx="176" cy="1100" r="3"></circle><circle cx="200" cy="1100" r="3"></circle><circle cx="224" cy="1100" r="3"></circle><circle cx="248" cy="1100" r="3"></circle></g>
+    <g><circle cx="80" cy="1124" r="3"></circle><circle cx="104" cy="1124" r="3"></circle><circle cx="128" cy="1124" r="3"></circle><circle cx="152" cy="1124" r="3"></circle><circle cx="176" cy="1124" r="3"></circle><circle cx="200" cy="1124" r="3"></circle><circle cx="224" cy="1124" r="3"></circle><circle cx="248" cy="1124" r="3"></circle></g>
+    <g><circle cx="80" cy="1148" r="3"></circle><circle cx="104" cy="1148" r="3"></circle><circle cx="128" cy="1148" r="3"></circle><circle cx="152" cy="1148" r="3"></circle><circle cx="176" cy="1148" r="3"></circle><circle cx="200" cy="1148" r="3"></circle><circle cx="224" cy="1148" r="3"></circle><circle cx="248" cy="1148" r="3"></circle></g>
+  </g>
+
+  
+  <rect x="408" y="432" width="344" height="736" rx="56" fill="#26262a"></rect>
+  <rect x="412" y="436" width="336" height="728" rx="52" fill="#3a3a3f"></rect>
+  <rect x="420" y="446" width="320" height="708" rx="44" fill="#ffffff"></rect>
+
+  <g clip-path="url(#screenClip)">
+    
+    <rect x="535" y="458" width="90" height="26" rx="13" fill="#000000"></rect>
+    
+    <text x="446" y="494" class="body" font-size="17" font-weight="700" fill="#1c1c1f">9:41</text>
+    <g fill="#1c1c1f">
+      <rect x="664" y="481" width="3" height="9" rx="1"></rect>
+      <rect x="669" y="478" width="3" height="12" rx="1"></rect>
+      <rect x="674" y="475" width="3" height="15" rx="1"></rect>
+      <rect x="679" y="472" width="3" height="18" rx="1"></rect>
+    </g>
+    <path d="M690 479 a8 8 0 0 1 11 0" fill="none" stroke="#1c1c1f" stroke-width="2.2" stroke-linecap="round"></path>
+    <path d="M693.5 483 a3.5 3.5 0 0 1 4 0" fill="none" stroke="#1c1c1f" stroke-width="2.2" stroke-linecap="round"></path>
+    <circle cx="695.5" cy="487" r="1.4" fill="#1c1c1f"></circle>
+    <rect x="708" y="476" width="20" height="12" rx="3" fill="none" stroke="#1c1c1f" stroke-width="1.6"></rect>
+    <rect x="710.5" y="478.5" width="13" height="7" rx="1.5" fill="#1c1c1f"></rect>
+
+    
+    <text x="442" y="546" class="body" font-size="19" fill="#8a8a8a">Welcome back,</text>
+    <text x="442" y="574" font-size="24" font-weight="700" fill="#1c1c1f">Developer</text>
+    
+    <path d="M704 538 a9 9 0 0 1 18 0 c0 7 3 9 3 9 H701 c0 0 3 -2 3 -9 z" fill="none" stroke="#1c1c1f" stroke-width="1.8" stroke-linejoin="round"></path>
+    <path d="M709 552 a4 4 0 0 0 8 0" fill="none" stroke="#1c1c1f" stroke-width="1.8"></path>
+    <circle cx="722" cy="532" r="5" fill="#e3741b"></circle>
+
+    
+    <rect x="442" y="592" width="296" height="156" rx="16" fill="#f7f5f2"></rect>
+    <text x="464" y="624" class="body" font-size="15" fill="#7a7a7a">Active Users</text>
+    <text x="464" y="656" font-size="27" font-weight="700" fill="#1c1c1f">12,540</text>
+    <text x="580" y="654" class="body" font-size="15" font-weight="600" fill="#1f9d55">+12%</text>
+    <polyline points="464,716 488,708 512,712 536,694 560,700 584,676 608,684 632,664 660,650" fill="none" stroke="#e3741b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></polyline>
+    <circle cx="660" cy="650" r="6" fill="#e3741b"></circle>
+
+    
+    <rect x="442" y="762" width="296" height="156" rx="16" fill="#f7f5f2"></rect>
+    <text x="464" y="794" class="body" font-size="15" fill="#7a7a7a">Sessions</text>
+    <text x="464" y="826" font-size="27" font-weight="700" fill="#1c1c1f">8,620</text>
+    <text x="572" y="824" class="body" font-size="15" font-weight="600" fill="#1f9d55">+9%</text>
+    <g fill="#e3741b">
+      <rect x="464" y="868" width="14" height="28" rx="3"></rect>
+      <rect x="484" y="858" width="14" height="38" rx="3"></rect>
+      <rect x="504" y="876" width="14" height="20" rx="3" fill="#f0c19a"></rect>
+      <rect x="524" y="850" width="14" height="46" rx="3"></rect>
+      <rect x="544" y="864" width="14" height="32" rx="3"></rect>
+      <rect x="564" y="846" width="14" height="50" rx="3"></rect>
+      <rect x="584" y="858" width="14" height="38" rx="3"></rect>
+      <rect x="604" y="838" width="14" height="58" rx="3"></rect>
+      <rect x="624" y="852" width="14" height="44" rx="3" fill="#f0c19a"></rect>
+      <rect x="644" y="844" width="14" height="52" rx="3"></rect>
+    </g>
+
+    
+    <rect x="442" y="932" width="296" height="120" rx="16" fill="#f7f5f2"></rect>
+    <text x="464" y="964" class="body" font-size="15" fill="#7a7a7a">Performance</text>
+    <text x="464" y="996" font-size="27" font-weight="700" fill="#1c1c1f">98.6%</text>
+    <text x="576" y="994" class="body" font-size="15" font-weight="600" fill="#1f9d55">+2.1%</text>
+    <rect x="464" y="1018" width="252" height="10" rx="5" fill="#e6e3de"></rect>
+    <rect x="464" y="1018" width="172" height="10" rx="5" fill="#e3741b"></rect>
+
+    
+    <line x1="420" y1="1092" x2="740" y2="1092" stroke="#eeeae4" stroke-width="1.5"></line>
+    
+    <path d="M455 1126 v-14 l13 -11 13 11 v14 a2 2 0 0 1 -2 2 h-22 a2 2 0 0 1 -2 -2 z" fill="#e3741b"></path>
+    
+    <g fill="none" stroke="#b6b2ab" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M512 1128 v-22"></path><path d="M512 1106 l8 -8 6 6 9 -11"></path></g>
+    
+    <circle cx="580" cy="1114" r="22" fill="#e3741b"></circle>
+    <path d="M580 1104 v20 M570 1114 h20" stroke="#ffffff" stroke-width="3" stroke-linecap="round"></path>
+    
+    <g fill="none" stroke="#b6b2ab" stroke-width="2.2"><circle cx="636" cy="1108" r="5"></circle><circle cx="650" cy="1108" r="5"></circle><path d="M627 1126 a9 9 0 0 1 18 0" stroke-linecap="round"></path><path d="M645 1126 a9 9 0 0 1 14 -2.5" stroke-linecap="round"></path></g>
+    
+    <g fill="none" stroke="#b6b2ab" stroke-width="2.2"><circle cx="700" cy="1114" r="6"></circle><path d="M700 1100 v4 M700 1124 v4 M686 1114 h4 M710 1114 h4 M690 1104 l3 3 M707 1121 l3 3 M710 1104 l-3 3 M693 1121 l-3 3"></path></g>
+  </g>
+
+  
+  
+  <rect x="95" y="1294" width="84" height="84" rx="16" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-opacity="0.85"></rect>
+  <path d="M142 1310 l-16 26 h12 l-2 18 16 -28 h-12 z" fill="#ffffff"></path>
+  <text x="232" y="1322" font-size="29" font-weight="700" fill="#ffffff">FAST DEVELOPMENT</text>
+  <text x="232" y="1354" class="body" font-size="23" fill="#fdeede">Hot reload, reusable components,</text>
+  <text x="232" y="1382" class="body" font-size="23" fill="#fdeede">and a powerful ecosystem.</text>
+  <line x1="232" y1="1418" x2="720" y2="1418" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"></line>
+
+  
+  <rect x="95" y="1444" width="84" height="84" rx="16" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-opacity="0.85"></rect>
+  <rect x="123" y="1460" width="28" height="52" rx="6" fill="none" stroke="#ffffff" stroke-width="2.4"></rect>
+  <line x1="132" y1="1504" x2="142" y2="1504" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"></line>
+  <text x="232" y="1472" font-size="29" font-weight="700" fill="#ffffff">CROSS-PLATFORM</text>
+  <text x="232" y="1504" class="body" font-size="23" fill="#fdeede">Deliver native performance on</text>
+  <text x="232" y="1532" class="body" font-size="23" fill="#fdeede">iOS and Android.</text>
+  <line x1="232" y1="1568" x2="720" y2="1568" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"></line>
+
+  
+  <rect x="95" y="1594" width="84" height="84" rx="16" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-opacity="0.85"></rect>
+  <path d="M137 1610 l16 6 v13 c0 11 -8 17 -16 20 c-8 -3 -16 -9 -16 -20 v-13 z" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="round"></path>
+  <polyline points="130,1635 135,1640 145,1628" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></polyline>
+  <text x="232" y="1622" font-size="29" font-weight="700" fill="#ffffff">RELIABLE &amp; SCALABLE</text>
+  <text x="232" y="1654" class="body" font-size="23" fill="#fdeede">Built for production with</text>
+  <text x="232" y="1682" class="body" font-size="23" fill="#fdeede">best-in-class tools.</text>
+  <line x1="232" y1="1718" x2="720" y2="1718" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"></line>
+
+  
+  <rect x="95" y="1744" width="84" height="84" rx="16" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-opacity="0.85"></rect>
+  <g fill="#ffffff">
+    <circle cx="137" cy="1772" r="9"></circle>
+    <circle cx="120" cy="1778" r="7"></circle>
+    <circle cx="154" cy="1778" r="7"></circle>
+    <path d="M122 1808 a15 15 0 0 1 30 0 z"></path>
+    <path d="M108 1808 a12 12 0 0 1 13 -11 a18 18 0 0 0 -5 11 z"></path>
+    <path d="M166 1808 a12 12 0 0 0 -13 -11 a18 18 0 0 1 5 11 z"></path>
+  </g>
+  <text x="232" y="1772" font-size="29" font-weight="700" fill="#ffffff">DEVELOPER FRIENDLY</text>
+  <text x="232" y="1804" class="body" font-size="23" fill="#fdeede">JavaScript, TypeScript, and</text>
+  <text x="232" y="1832" class="body" font-size="23" fill="#fdeede">a thriving community.</text>
+
+  
+  <rect x="95" y="1858" width="618" height="60" rx="2" fill="#1f2024"></rect>
+  <svg x="120" y="1862" width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#e3741b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2 0-2.8a2 2 0 0 0-3 -.2z"></path>
+    <path d="M12 15l-3-3a11 11 0 0 1 5-9c2 0 4 0 5 1s1 3 1 5a11 11 0 0 1-9 5z"></path>
+    <path d="M9 12H5s.5-2 1.5-3 3-1 3-1M12 15v4s2-.5 3-1.5 1-3 1-3"></path>
+    <circle cx="15" cy="9" r="1.4"></circle>
+  </svg>
+  <line x1="188" y1="1872" x2="188" y2="1904" stroke="#4a4b50" stroke-width="1.5"></line>
+  <text x="212" y="1885" font-size="25" font-weight="700" fill="#ffffff">BUILD THE FUTURE.</text>
+  <text x="212" y="1911" font-size="22" font-weight="600" fill="#e3741b">Start with React Native.</text>
+</svg>

@@ -9,7 +9,7 @@
 #          runs supervisord as PID 1.
 
 # ─────────────────────────────────────────────────────────────
-FROM php:8.3-fpm-bookworm AS base
+FROM php:8.3.36-fpm-bookworm AS base
 
 RUN apt-get update -qq \
  && apt-get install -y -qq --no-install-recommends \
